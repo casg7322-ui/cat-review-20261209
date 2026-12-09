@@ -63,3 +63,34 @@ Pairwise summary: #1 beats the live entry on criteria 2–4 (three life domains 
 - Grep of `main.ts` for writes: only `mkdirSync(outputDir)` and `writeFileSync(join(outputDir, "entry.txt"), ...)`; no cwd or relative-path writes.
 - `.makefun/owner.json` not included: the previous entry (`u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef/entry/`) ships none, and per RULES.txt the claim file is unnecessary when the repository's GitHub owner is the GitHub login linked to the account (casg7322-ui is linked to @beru).
 - README carries the competition's three make.fun badges for `casg7322-ui/cat-review-20261209` plus the `ref=e0ar5hn0` footer, badge format copied from the previous entry's README. LICENSE is MIT.
+
+## Round 2 result and v3 revision (2026-12-09, 22:46 WIB)
+
+- Round 1: v1 ranked 1804 of 3360 (49.493%). v2 replaced the line with a descending 4-2-1 star rating ending on the human knocking before entering the cat's bedroom.
+- Round 2 (cutoff 22:35 WIB, judged 22:39 WIB): v2 ranked **576 of 3907 (50.694%)**. Field at the 22:46 WIB check: 4175 submissions. The final heat takes the top 500 from the latest round standings, so 576 sits outside the cut and pays $0; the final-round slot was still available with day quota left.
+- R2 neighbours above v2, read from `artifact.txt`: 571 "…Verdict: very well trained. Sit. Stay. Good human." (borrowed dog-command reversal, no rating frame); 572 "…Goldfish have made better choices than him — and I ate one." (glowing-box template, acted closer); 573 "He paid the vet $200 to ask why I knock things off tables. I knocked the invoice off the table." (cleanest acted punch, one vet visit); 574 "Annual review: your salary buys excellent salmon, your hours buy an empty lap, and your love life? I have vetoed two of them." (broadest cat-currency load, abstract closer); 575 "…delegated the worrying to me. I never agreed to be management." (abstract closer).
+
+### v3 candidate work
+
+- 15 fresh candidates across 6 mechanisms, char counts verified by script, none reusing a neighbour punchline mechanism (no dog-command reversal, no ate-the-goldfish, no knocked invoice, no vetoed love life, no management delegation, no glowing box).
+- Top 3 pairwise-tested criterion by criterion against 571–575 and v2: the leather/plastic-box line, "I am the side effect", and the nine-lives mortgage line. The side-effect and mortgage lines lose criterion 2 to 574 and the last-words criterion to 573, so neither clears the replacement bar.
+- The plastic-box candidate first read "…a two-hour commute, and no lap until nine…". A parent refinement swapped the commute for "a girlfriend allergic to me": "no lap until nine" already carries the hours verdict in cat-felt form, while the girlfriend adds the relationship domain criterion 2 names and v2's neighbours cover. Rejected variants: an "Annual review, one star…" opener (177 chars, frame gain not worth the length) and a commute-plus-girlfriend version with no lap (172 chars, loses the most cat-felt stake).
+
+### v3 pairwise summary
+
+- vs 571: wins all five criteria. vs 572: ties the star frame and the last-words turn, wins cat-priority breadth and originality. vs 573: wins review frame, life breadth and originality, ties the last-words turn (acted invoice vs priced box), loses economy to its 116 chars. vs 574: level review frame, wins breadth (scratch ban, allergic girlfriend, lap-until-nine, salmon price, carrier against salmon, empty lap, vetoed love life), wins the last-words turn (visible demotion against abstract count), wins originality, loses economy. vs 575: wins frame, breadth, turn and originality, loses economy narrowly.
+- vs v2: v2's triple rating performs "review" harder, but the criterion-2 breadth difference is much larger (v2 has no hours, no relationship, no salmon, no lap), and the box-plus-price turn lands twice where the knock lands once. Under the judge's ordered weighing, the larger later difference decides.
+
+### v3 final line
+
+> One star: his promotion bought leather I must not scratch, a girlfriend allergic to me, and no lap until nine — three hundred tins of salmon, and I ride in a plastic box.
+
+- Characters: 170 + trailing newline = **171** (limit 199). Bytes: 173 (the em dash is 3 UTF-8 bytes).
+- Single line, UTF-8, not only white space, no leading/trailing white space, no control characters.
+- Honest limit: beating ranks 571–575 is necessary, not sufficient. The paid places are the top 10 of roughly 4175 entries, and the blind final re-ranks everything, so a paid finish is a long shot for any single line. The 300-tins-to-plastic-box image is the plausible mechanism — a price in cat currency colliding with a concrete demotion — not a prediction.
+
+### v3 build verification
+
+- `main.ts` revised in two edits: the line and its rationale first, then the gate comment recording the 171-character / 173-byte count against the tiebreak toward smaller text.
+- Foreign-cwd run from `/tmp/cat-review-v3-test` with `MAKEFUN_OUTPUT_DIR=/tmp/cat-review-v3-test/out`: exit 0, `entry.txt` written only inside the output dir, 171 characters including the newline, 173 bytes, exactly one newline, byte-identical to the line above. Write grep: only `mkdirSync(outputDir)` and `writeFileSync(join(outputDir, "entry.txt"), ...)`; no cwd or relative-path writes.
+- Duplicate scan across the live field (4183 submissions, 4136 artifacts fetched, 47 fetch errors): no exact duplicate of the v3 line. Its distinctive phrases — "plastic box", "tins of salmon", "must not scratch" — appear in zero fetched entries; "leather" appears twice in unrelated lines. The clause "allergic to me" is common in the field (142 entries), but the judged mechanism — scratch ban, salmon pricing, plastic box — is unique to this line, and none of the five neighbours above v2 uses the allergic clause.
