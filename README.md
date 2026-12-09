@@ -8,9 +8,9 @@ A make.fun bounty entry for "Your Cat's One-Line Review of Your Life Choices": o
 
 The line:
 
-> One star: his promotion bought leather I must not scratch, a girlfriend allergic to me, and no lap until nine — three hundred tins of salmon, and I ride in a plastic box.
+> One star. Promotion: leather I mustn't scratch. Girlfriend: allergic to me. Lap: none till nine. Salmon: 300 tins. And I ride in a plastic box.
 
-The mechanism is a one-star review where every life choice is priced as a cat loss. The promotion is judged three times over — leather the cat must not scratch, a girlfriend allergic to the cat, a lap gone until nine — so career, money, relationships and hours all go through feline judgment in a single escalation. Then the turn lands on the final words: the car costs three hundred tins of salmon, priced in cat currency, and the cat rides in a plastic box. The human's upgrade is the cat's humiliation, concrete and irreversible rather than abstract, and the sentence stops exactly where the insult lands.
+The mechanism is a one-star review itemised like a ledger of grievances, where every life choice is priced as a cat loss. The verdict comes first, then each choice is audited in turn — the promotion bought leather the cat mustn't scratch, the girlfriend is allergic to the cat, the lap is none till nine, the price is 300 tins of salmon — so career, money, relationships and hours all go through feline judgment in five clipped beats. Then the only full sentence breaks the pattern on the final words: the cat rides in a plastic box. The human's upgrade is the cat's humiliation, concrete and irreversible rather than abstract, and the line stops exactly where the insult lands.
 
 `main.ts` holds the line as a constant, validates it against the bounty gate (1–199 characters including the trailing newline, not only white space, single line, no leading/trailing white space, no control characters), and writes it to `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, default `/output`). The program is deterministic: no dates, no randomness, no network, and no writes anywhere else.
 
