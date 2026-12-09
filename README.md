@@ -8,9 +8,9 @@ A make.fun bounty entry for "Your Cat's One-Line Review of Your Life Choices": o
 
 The line:
 
-> Two stars: a promotion, a bigger flat, and a girlfriend allergic to me — dinner's at nine, my sun patch is gone, my lap is hers, and my home is negotiable.
+> Four stars for the flat his promotion bought, two for the heating, one for the man — he now knocks before entering my bedroom.
 
-The mechanism is a one-to-one mapping between the human's successes and the cat's losses. The promotion moves dinner to nine, the bigger flat costs the sun patch, and the girlfriend allergic to the cat takes the lap — then the stakes jump from comfort to territory on the last word: negotiable. Every verdict is coloured by a cat's priorities (feeding time, the patch of sun, the lap, the home), and the career, the money, and the relationship are all judged in a single breath.
+The mechanism is a descending star rating priced in cat currency. The promotion is judged as shelter (four stars for the flat it bought), the money as warmth (two for the heating), and the man himself last (one) — then the turn lands on the final words: the human who paid for the home now knocks before entering the cat's bedroom, demoted to a guest in his own flat. Career, money, and territory are all judged in a single escalation, and the consequence is concrete and irreversible rather than abstract.
 
 `main.ts` holds the line as a constant, validates it against the bounty gate (1–199 characters including the trailing newline, not only white space, single line, no leading/trailing white space, no control characters), and writes it to `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, default `/output`). The program is deterministic: no dates, no randomness, no network, and no writes anywhere else.
 

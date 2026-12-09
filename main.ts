@@ -1,11 +1,14 @@
 // Your Cat's One-Line Review of Your Life Choices
 //
-// The line is a star-rated review in the cat's own voice. The human's
-// three "successes" map one-to-one onto cat losses: the promotion moves
-// dinner to nine, the bigger flat costs the sun patch, and the girlfriend
-// allergic to the cat takes the lap and makes the home itself negotiable.
-// The turn lands on the last word, where the stakes jump from comfort
-// to territory.
+// The line is a star-rated review in the cat's own voice, and the
+// rating itself does the judging: four stars for the flat the
+// promotion bought, two for the heating, one for the man. Each score
+// is priced in cat currency — career becomes shelter, money becomes
+// warmth — and the descending numbers set up the turn on the last
+// words, where the human who paid for the home is demoted to knocking
+// before he enters the cat's bedroom. One escalation, one concrete
+// and irreversible consequence, no clause wasted on the human's
+// résumé.
 //
 // Revision note: the first draft validated only the character count,
 // the not-only-whitespace rule, and the single-line rule. It ran
@@ -19,7 +22,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Two stars: a promotion, a bigger flat, and a girlfriend allergic to me — dinner's at nine, my sun patch is gone, my lap is hers, and my home is negotiable.";
+  "Four stars for the flat his promotion bought, two for the heating, one for the man — he now knocks before entering my bedroom.";
 
 // Kit gate: /output/entry.txt must be UTF-8 text of 1 to 199 characters,
 // not only white space. The task adds: a single line. The trailing
