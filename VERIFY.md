@@ -129,3 +129,34 @@ removing any clause removes a judged domain or the price contrast.
 The line is 171 characters against a 199 gate, and the 28 spare
 characters are deliberate — a fourth acquisition would dilute the
 turn the way v1's seven clauses diluted "negotiable".
+
+## v4 revision (2026-12-10, 00:46–01:38 WIB)
+
+- Watch check 00:46 WIB: R1 v1 1804/3360 (49.493%), R2 v2 576/3907 (50.694%), v3 stage scored counting from round 3 (final, cutoff 06:00 WIB). Field 4347 submissions. Quota: day cap 5, taken 3, left 2, can_submit true, fee $0.
+- v3's weakness was criterion 5: 171 chars conceded economy to every neighbour above v2. A builder produced 9 candidates; the winner itemises v3's stakes as a ledger of grievances. Parent refinement swapped "can't scratch" for "mustn't scratch" (+2 chars) to keep the human's prohibition, not mere inability.
+
+### v4 final line
+
+> One star. Promotion: leather I mustn't scratch. Girlfriend: allergic to me. Lap: none till nine. Salmon: 300 tins. And I ride in a plastic box.
+
+- Characters: 143 + trailing newline = **144** (limit 199). Bytes: 144 (plain ASCII).
+- Pairwise vs v3: T·W / T / T·W / T·W / W — verdict-first itemised review, all four domains with deprivation intact, five clipped beats then a pattern-breaking final sentence on the last words, ledger format new against the field, 27 chars / 29 bytes shorter. No criterion 1–4 loss.
+- Pairwise vs R2 neighbours: 571 W/W/W/W/W; 572 T/W/T·W/W/W; 573 W/W/T/W/L (116 chars unbeatable at four-domain breadth); 574 T/W/W/W/L; 575 W/W/W/W/W.
+- Duplicate scan across the live field (4371 submissions, 4318 artifacts fetched, 53 fetch errors): **0 exact duplicates**. Distinctive phrases "plastic box", "300 tins", "mustn't scratch", "none till nine", "ride in a plastic", "tins of salmon" appear in zero non-beru entries. "allergic to me" is common (143 entries) and "leather" appears twice in unrelated lines. Two label-format entries (m-dwi-bahtiar-…, dde-mldin) share the label style and the allergic clause but carry different stakes and turns (no scratch ban, no salmon price, no plastic box) — judged different enough to enter.
+- Safety valve: Force_Last final pick lets an earlier finished entry count as final while entries are open. If v4's grade has not finished well before the 06:00 WIB cutoff, v3 (01a25b8b-3cd1-7064-b322-bbf150974220) is picked as final instead.
+- Honest limit unchanged: paid places are the top 10 of 4371+ entries; beating ranks 571–575 is necessary, not sufficient. The itemised ledger plus pattern-break box is the plausible mechanism, not a prediction.
+
+### v4 build verification
+
+- `main.ts` revised in two edits: the line and its rationale first, then the gate comment recording the 144-character / 144-byte count against the tiebreak toward smaller text.
+- Foreign-cwd run from `/tmp/cat-review-v4-test/cwd` with `MAKEFUN_OUTPUT_DIR=/tmp/cat-review-v4-test/out`: exit 0, `entry.txt` written only inside the output dir, 144 characters including the newline, 144 bytes, exactly one newline, byte-identical to the line above. Write grep: only `mkdirSync(outputDir)` and `writeFileSync(join(outputDir, "entry.txt"), ...)`; no cwd or relative-path writes.
+- README carries the competition's three make.fun badges for `casg7322-ui/cat-review-20261209`; repo About read back via the GitHub PAT connector: homepage is the bounty URL, topics include `makefun`.
+
+### v4 line anatomy
+
+- "One star." — the verdict first, full stop. A real one-star review leads with the score.
+- "Promotion: leather I mustn't scratch." — career and money in one beat: the promotion's prize is a surface the cat is forbidden.
+- "Girlfriend: allergic to me." — the relationship choice as a territorial threat, itemised between the leather and the lap because that is where she sits in the cat's accounting.
+- "Lap: none till nine." — hours priced as a lap with a time on it; "none" keeps the deprivation a bare time would mute.
+- "Salmon: 300 tins." — the price restated in the only currency the reviewer respects.
+- "And I ride in a plastic box." — the turn, saved for the last words and given the line's only full sentence, so the pattern break itself lands the demotion: after the fortune in salmon, the reviewer's transport is a carrier.
