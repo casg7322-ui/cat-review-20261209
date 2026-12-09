@@ -94,3 +94,38 @@ Pairwise summary: #1 beats the live entry on criteria 2–4 (three life domains 
 - `main.ts` revised in two edits: the line and its rationale first, then the gate comment recording the 171-character / 173-byte count against the tiebreak toward smaller text.
 - Foreign-cwd run from `/tmp/cat-review-v3-test` with `MAKEFUN_OUTPUT_DIR=/tmp/cat-review-v3-test/out`: exit 0, `entry.txt` written only inside the output dir, 171 characters including the newline, 173 bytes, exactly one newline, byte-identical to the line above. Write grep: only `mkdirSync(outputDir)` and `writeFileSync(join(outputDir, "entry.txt"), ...)`; no cwd or relative-path writes.
 - Duplicate scan across the live field (4183 submissions, 4136 artifacts fetched, 47 fetch errors): no exact duplicate of the v3 line. Its distinctive phrases — "plastic box", "tins of salmon", "must not scratch" — appear in zero fetched entries; "leather" appears twice in unrelated lines. The clause "allergic to me" is common in the field (142 entries), but the judged mechanism — scratch ban, salmon pricing, plastic box — is unique to this line, and none of the five neighbours above v2 uses the allergic clause.
+
+### v3 line anatomy
+
+Clause by clause, against the judge's five criteria in order:
+
+- "One star:" — the review frame is literal and immediate. The verdict
+  is stated before any evidence, the way a real one-star review works,
+  and the cat's disdain is in the score itself rather than in adjectives.
+- "his promotion bought" — the career choice is the subject, and the
+  verb makes the promotion an acquisition the cat then audits item by
+  item. Nothing the human gained is described in human terms.
+- "leather I must not scratch" — money judged by a scratching ban. The
+  most expensive surface in the home is the one the cat is forbidden,
+  which prices the purchase in feline currency without naming a sum.
+- "a girlfriend allergic to me" — the relationship choice, judged as a
+  territorial and health threat. She is listed between the leather and
+  the lap because that is where she sits in the cat's accounting: one
+  more acquisition that costs the cat something.
+- "no lap until nine" — the hours choice, priced as a lap with a time
+  on it. "Until nine" is the specificity that separates a felt loss
+  from an abstract complaint about absence.
+- "three hundred tins of salmon" — the car's price restated in the only
+  currency the reviewer respects. The number is large enough to sound
+  like a fortune and concrete enough to picture stacked in a kitchen.
+- "and I ride in a plastic box" — the turn, saved for the last words.
+  After the fortune in salmon, the reviewer's actual transport is a
+  carrier. The demotion is visible, irreversible within the line, and
+  funnier for being stated flatly, with no adjective doing the work.
+
+Economy check: three acquisitions, one price, one consequence. Each
+clause either prices a choice in cat currency or sets up the box;
+removing any clause removes a judged domain or the price contrast.
+The line is 171 characters against a 199 gate, and the 28 spare
+characters are deliberate — a fourth acquisition would dilute the
+turn the way v1's seven clauses diluted "negotiable".
